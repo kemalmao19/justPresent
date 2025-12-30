@@ -1,0 +1,52 @@
+/* src/components/FileControls/FileControls.css */
+.file-controls {
+  display: flex;
+  gap: var(--spacing);
+  align-items: center;
+  background: var(--dark);
+  padding: 4px;
+  border: var(--border-width) solid var(--primary);
+}
+
+.file-btn {
+  padding: 6px 16px;
+  border: var(--border-width) solid var(--dark);
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  font-weight: 900;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.1s;
+  min-width: 80px;
+}
+
+.new-btn {
+  background: var(--primary);
+  color: var(--dark);
+}
+
+.open-btn {
+  background: var(--light);
+  color: var(--dark);
+}
+
+.save-btn {
+  background: var(--accent);
+  color: var(--light);
+}
+
+.file-btn:hover:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 3px 3px 0 var(--dark);
+}
+
+.file-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.file-btn:active:not(:disabled) {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--dark);
+}

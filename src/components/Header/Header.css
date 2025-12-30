@@ -1,0 +1,90 @@
+/* Update src/components/Header/Header.css */
+.header {
+  background: var(--primary);
+  border-bottom: var(--border-width) solid var(--dark);
+  padding: calc(var(--spacing) * 1.5);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: calc(var(--spacing) * 2);
+}
+
+.header-left,
+.header-center,
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing);
+}
+
+.header-center {
+  flex: 1;
+  justify-content: center;
+  min-width: 300px;
+}
+
+.title {
+  font-size: 2.5em;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+  color: var(--accent);
+  text-shadow: 2px 2px 0 var(--dark);
+  margin: 0;
+  white-space: nowrap;
+}
+
+.subtitle {
+  font-weight: bold;
+  color: var(--dark);
+  font-size: 1.1em;
+  background: var(--light);
+  padding: 4px 12px;
+  border: 2px solid var(--dark);
+  white-space: nowrap;
+}
+
+.slide-counter {
+  background: var(--accent);
+  color: var(--light);
+  padding: 8px 16px;
+  border: var(--border-width) solid var(--dark);
+  font-weight: bold;
+  font-size: 1.2em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Responsive adjustments for header */
+@media (max-width: 1024px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+    gap: calc(var(--spacing) * 1.5);
+  }
+  
+  .header-left,
+  .header-center,
+  .header-right {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .header-center {
+    order: 3;
+  }
+}
+
+@media (max-width: 480px) {
+  .file-controls {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .file-btn {
+    min-width: 70px;
+    padding: 6px 12px;
+    font-size: 11px;
+  }
+}

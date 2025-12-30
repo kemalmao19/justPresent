@@ -1,0 +1,21 @@
+/* src/components/Footer/Footer.css */
+.footer {
+  padding: calc(var(--spacing) * 1.5);
+  text-align: center;
+  font-size: 0.9em;
+  background: var(--primary);
+  color: var(--dark);
+  border-top: var(--border-width) solid var(--dark);
+  font-weight: bold;
+}
+
+.shortcuts {
+  margin-top: 6px;
+  font-size: 0.8em;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+  background: var(--light);
+  padding: 4px 8px;
+  border: 2px solid var(--dark);
+  display: inline-block;
+}
