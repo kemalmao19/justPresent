@@ -50,3 +50,9 @@
   transform: translate(3px, 3px);
   box-shadow: 1px 1px 0 var(--dark);
 }
+
+/* Add to src/components/FileControls/FileControls.css */
+.clear-btn {
+  background: var(--accent);
+  color: var(--light);
+}

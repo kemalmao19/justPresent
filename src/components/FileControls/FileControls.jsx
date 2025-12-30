@@ -2,7 +2,7 @@
 import React, { useRef } from 'react';
 import './FileControls.css';
 
-const FileControls = ({ text = '', onTextChange }) => {
+const FileControls = ({ text = '', onTextChange, onClearStorage }) => {
   const fileInputRef = useRef(null);
 
   const handleSave = () => {
@@ -33,7 +33,6 @@ const FileControls = ({ text = '', onTextChange }) => {
       };
       reader.readAsText(file);
     }
-    // Reset input to allow selecting same file again
     e.target.value = null;
   };
 
@@ -42,6 +41,12 @@ const FileControls = ({ text = '', onTextChange }) => {
       if (onTextChange) {
         onTextChange('# New Presentation\n\n---\n\n## Start writing\n* Your content here');
       }
+    }
+  };
+
+  const handleClear = () => {
+    if (onClearStorage) {
+      onClearStorage();
     }
   };
 
@@ -68,6 +73,13 @@ const FileControls = ({ text = '', onTextChange }) => {
         disabled={!text || !text.trim()}
       >
         SAVE
+      </button>
+      <button 
+        className="file-btn clear-btn"
+        onClick={handleClear}
+        title="Clear auto-saved data"
+      >
+        CLEAR
       </button>
       <input
         type="file"

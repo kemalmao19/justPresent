@@ -7,10 +7,21 @@
   color: var(--dark);
   border-top: var(--border-width) solid var(--dark);
   font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
 }
 
 .shortcuts {
-  margin-top: 6px;
   font-size: 0.8em;
   letter-spacing: 0px;
   text-transform: uppercase;
@@ -18,4 +29,26 @@
   padding: 4px 8px;
   border: 2px solid var(--dark);
   display: inline-block;
+}
+
+.save-status {
+  font-size: 0.8em;
+  background: var(--secondary);
+  color: var(--light);
+  padding: 4px 8px;
+  border: 2px solid var(--dark);
+  font-family: 'Courier New', monospace;
+}
+
+@media (max-width: 768px) {
+  .footer-info {
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .shortcuts,
+  .save-status {
+    width: 100%;
+    text-align: center;
+  }
 }
